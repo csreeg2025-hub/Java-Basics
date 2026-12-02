@@ -1,3 +1,4 @@
+package javaexpert;
 import java.util.Scanner;
 
 public class PatternDemo5
